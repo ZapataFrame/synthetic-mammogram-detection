@@ -1,0 +1,113 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": "/run/media/zapata/F/Real/DMID-DICOM",
+    "EXISTING_PNG_FOLDER": null,
+    "EXISTING_RGB_FOLDER": null
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": false,
+  "ADD_SUFFIX": false,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": false,
+    "MAX_VALUE": 255.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 0,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": {
+      "total": 510,
+      "processed": 510,
+      "converted_rgb_to_single": 488,
+      "non_uint16": 510,
+      "omitted_non_uint16": 0,
+      "missing_laterality": 510,
+      "flipped_right": 0,
+      "errors": 0
+    },
+    "RGB": {
+      "total": 510,
+      "processed": 510,
+      "resolution": 512
+    },
+    "FLIP": {
+      "total": 510,
+      "processed": 510,
+      "flipped": 228,
+      "not_flipped": 282,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 510,
+      "processed": 486,
+      "errors": 24
+    },
+    "SPLIT": {
+      "total": 486,
+      "training": 389,
+      "test": 97,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 389,
+        "generated_tiles": 2018
+      },
+      "test": {
+        "processed_files": 97,
+        "generated_tiles": 508
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/images/png16",
+      "count": 510
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/images/rgb_512",
+      "count": 510
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/images/rectified",
+      "count": 486
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/splits/all",
+      "count": 486
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/splits/training",
+      "count": 389
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/splits/test",
+      "count": 97
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/width_splits/all",
+      "count": 2526
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/width_splits/training",
+      "count": 2018
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/DMID/width_splits/test",
+      "count": 508
+    }
+  }
+}

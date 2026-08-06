@@ -1,0 +1,104 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": null,
+    "EXISTING_PNG_FOLDER": "/run/media/zapata/F/Generated/monai_csaw_generated/train_recortadas",
+    "EXISTING_RGB_FOLDER": null
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": true,
+  "ADD_SUFFIX": false,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": true,
+    "MAX_VALUE": 3500.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 0,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": null,
+    "RGB": {
+      "total": 99999,
+      "processed": 99999,
+      "resolution": 512
+    },
+    "FLIP": {
+      "total": 99999,
+      "processed": 99999,
+      "flipped": 1,
+      "not_flipped": 99998,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 99999,
+      "processed": 99921,
+      "errors": 78
+    },
+    "SPLIT": {
+      "total": 99921,
+      "training": 79937,
+      "test": 19984,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 79937,
+        "generated_tiles": 438716
+      },
+      "test": {
+        "processed_files": 19984,
+        "generated_tiles": 109857
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/images/png16",
+      "count": 99999
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/images/rgb_512",
+      "count": 99999
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/images/rectified",
+      "count": 99921
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/splits/all",
+      "count": 99921
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/splits/training",
+      "count": 79937
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/splits/test",
+      "count": 19984
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/width_splits/all",
+      "count": 548573
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/width_splits/training",
+      "count": 438716
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/width_splits/test",
+      "count": 109857
+    }
+  }
+}

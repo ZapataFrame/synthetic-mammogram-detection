@@ -1,0 +1,100 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": null,
+    "EXISTING_PNG_FOLDER": null,
+    "EXISTING_RGB_FOLDER": "/run/media/zapata/F/Generated/MammoGANesis_generated/data"
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": false,
+  "ADD_SUFFIX": false,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": false,
+    "MAX_VALUE": 3500.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 10,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": null,
+    "RGB": null,
+    "FLIP": {
+      "total": 942,
+      "processed": 942,
+      "flipped": 530,
+      "not_flipped": 412,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 942,
+      "processed": 940,
+      "errors": 2
+    },
+    "SPLIT": {
+      "total": 940,
+      "training": 752,
+      "test": 188,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 752,
+        "generated_tiles": 3813
+      },
+      "test": {
+        "processed_files": 188,
+        "generated_tiles": 962
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/images/png16",
+      "count": 0
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/images/rgb_512",
+      "count": 942
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/images/rectified",
+      "count": 940
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/splits/all",
+      "count": 940
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/splits/training",
+      "count": 752
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/splits/test",
+      "count": 188
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/width_splits/all",
+      "count": 4775
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/width_splits/training",
+      "count": 3813
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis_th10/width_splits/test",
+      "count": 962
+    }
+  }
+}

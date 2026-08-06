@@ -1,0 +1,43 @@
+{
+  "experiment_name": "Ex2_vindr_inbreast_nlbs_original_vs_mame_mammoganesis",
+  "seed": 42,
+  "limit_per_dataset": 3000,
+  "real_dataset_roots": [
+    "/run/media/zapata/F/Dataset_mam-e/real/VinDr",
+    "/run/media/zapata/F/Dataset_mam-e/real/INbreast",
+    "/run/media/zapata/F/Dataset_mam-e/real/Nlbs",
+    "/run/media/zapata/F/Dataset_mam-e/real/Original"
+  ],
+  "fake_dataset_roots": [
+    "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24",
+    "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis"
+  ],
+  "real_train_folders": [
+    "/run/media/zapata/F/Dataset_mam-e/real/VinDr/width_splits/training",
+    "/run/media/zapata/F/Dataset_mam-e/real/INbreast/width_splits/training",
+    "/run/media/zapata/F/Dataset_mam-e/real/Nlbs/width_splits/training",
+    "/run/media/zapata/F/Dataset_mam-e/real/Original/width_splits/training"
+  ],
+  "real_test_folders": [
+    "/run/media/zapata/F/Dataset_mam-e/real/VinDr/width_splits/test",
+    "/run/media/zapata/F/Dataset_mam-e/real/INbreast/width_splits/test",
+    "/run/media/zapata/F/Dataset_mam-e/real/Nlbs/width_splits/test",
+    "/run/media/zapata/F/Dataset_mam-e/real/Original/width_splits/test"
+  ],
+  "fake_train_folders": [
+    "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/width_splits/training",
+    "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis/width_splits/training"
+  ],
+  "fake_test_folders": [
+    "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/width_splits/test",
+    "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis/width_splits/test"
+  ],
+  "model_names": [
+    "svm_linear",
+    "svm_rbf",
+    "random_forest",
+    "mlp"
+  ],
+  "training_samples": 14051,
+  "test_samples": 8950
+}

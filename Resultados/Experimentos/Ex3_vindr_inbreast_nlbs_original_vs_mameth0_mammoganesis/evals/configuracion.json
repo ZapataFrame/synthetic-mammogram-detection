@@ -1,0 +1,214 @@
+{
+  "experiment_name": "Ex3_vindr_inbreast_nlbs_original_vs_mameth0_mammoganesis",
+  "models_path": "/run/media/zapata/F/experiments/Ex3_vindr_inbreast_nlbs_original_vs_mameth0_mammoganesis/modelos",
+  "model_names": [
+    "svm_rbf",
+    "random_forest",
+    "mlp"
+  ],
+  "eval_datasets": [
+    {
+      "name": "VinDr",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/VinDr/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "INbreast",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/INbreast/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "DMID",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/DMID/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "Nlbs",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/Nlbs/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "Original",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/Original/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "CSAW-M",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "Dmid_png",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real-out/Dmid_png/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "Inbreast_png",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "CSAW-M_png",
+      "real_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/real-out/CSAW-M_png_py/width_splits/test"
+      ],
+      "fake_folders": []
+    },
+    {
+      "name": "MAM-E_S_s24",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_H_s24",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_H_s24/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s150",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s150/width_splits/test"
+      ]
+    },
+    {
+      "name": "Mambo",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/Mambo/width_splits/test"
+      ]
+    },
+    {
+      "name": "MammoGANesis",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MammoGANesis/width_splits/test"
+      ]
+    },
+    {
+      "name": "Monai",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/Monai_py/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s24_th_0",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/by_th/MAM-E_S_s24_th0/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s24_th_10",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/by_th/MAM-E_S_s24_th10/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s24_th_20",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/by_th/MAM-E_S_s24_th20/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s24_th_30",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/by_th/MAM-E_S_s24_th30/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s24_th_40",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s24/by_th/MAM-E_S_s24_th40/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s150_th_0",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s150/by_th/MAM-E_S_s150_th0/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s150_th_10",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s150/by_th/MAM-E_S_s150_th10/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s150_th_20",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s150/by_th/MAM-E_S_s150_th20/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_S_s150_th_40",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_S_s150/by_th/MAM-E_S_s150_th40/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_H_s24_th_0",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_H_s24/by_th/MAM-E_H_s24_th0/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_H_s24_th_10",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_H_s24/by_th/MAM-E_H_s24_th10/width_splits/test"
+      ]
+    },
+    {
+      "name": "MAM-E_H_s24_th_20",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/MAM-E_H_s24/by_th/MAM-E_H_s24_th20/width_splits/test"
+      ]
+    },
+    {
+      "name": "Mambo_th10",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/Mambo/by_th/Mambo_th10/width_splits/test"
+      ]
+    },
+    {
+      "name": "Mambo_th20",
+      "real_folders": [],
+      "fake_folders": [
+        "/run/media/zapata/F/Dataset_mam-e/fake/Mambo/by_th/Mambo_th20/width_splits/test"
+      ]
+    }
+  ]
+}

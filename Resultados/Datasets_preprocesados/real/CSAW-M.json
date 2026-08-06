@@ -1,0 +1,104 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": null,
+    "EXISTING_PNG_FOLDER": "/run/media/zapata/F/Real/CSAW-M/images/raw",
+    "EXISTING_RGB_FOLDER": null
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": true,
+  "ADD_SUFFIX": false,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": false,
+    "MAX_VALUE": 3500.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 0,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": null,
+    "RGB": {
+      "total": 10020,
+      "processed": 10020,
+      "resolution": 512
+    },
+    "FLIP": {
+      "total": 10020,
+      "processed": 10020,
+      "flipped": 3551,
+      "not_flipped": 6469,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 10020,
+      "processed": 10020,
+      "errors": 0
+    },
+    "SPLIT": {
+      "total": 10020,
+      "training": 8016,
+      "test": 2004,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 8016,
+        "generated_tiles": 44419
+      },
+      "test": {
+        "processed_files": 2004,
+        "generated_tiles": 11119
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/images/png16",
+      "count": 10020
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/images/rgb_512",
+      "count": 10020
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/images/rectified",
+      "count": 10020
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/splits/all",
+      "count": 10020
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/splits/training",
+      "count": 8016
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/splits/test",
+      "count": 2004
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/width_splits/all",
+      "count": 55538
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/width_splits/training",
+      "count": 44419
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/CSAW-M/width_splits/test",
+      "count": 11119
+    }
+  }
+}

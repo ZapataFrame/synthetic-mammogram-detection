@@ -1,0 +1,100 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": null,
+    "EXISTING_PNG_FOLDER": null,
+    "EXISTING_RGB_FOLDER": "/run/media/zapata/F/Generated/mam_e_generated/Siemens/24_30_steps/TH_10"
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": true,
+  "ADD_SUFFIX": false,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": false,
+    "MAX_VALUE": 3500.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 10,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": null,
+    "RGB": null,
+    "FLIP": {
+      "total": 213,
+      "processed": 213,
+      "flipped": 110,
+      "not_flipped": 103,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 213,
+      "processed": 213,
+      "errors": 0
+    },
+    "SPLIT": {
+      "total": 213,
+      "training": 170,
+      "test": 43,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 170,
+        "generated_tiles": 1137
+      },
+      "test": {
+        "processed_files": 43,
+        "generated_tiles": 278
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/images/png16",
+      "count": 0
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/images/rgb_512",
+      "count": 213
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/images/rectified",
+      "count": 213
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/splits/all",
+      "count": 213
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/splits/training",
+      "count": 170
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/splits/test",
+      "count": 43
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/width_splits/all",
+      "count": 1415
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/width_splits/training",
+      "count": 1137
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real/MAM-E_S_s24_th10/width_splits/test",
+      "count": 278
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "ROUTES": {
+    "DICOM_INPUT_FOLDER": null,
+    "EXISTING_PNG_FOLDER": "/mnt/ntfs/Datasets/Real/inbreastpng/Inbreast_png",
+    "EXISTING_RGB_FOLDER": null
+  },
+  "SEED": 42,
+  "OMIT_NON_UINT16": true,
+  "ADD_SUFFIX": true,
+  "PNG16_RGB_512x512": {
+    "ONLY_RESIZE": true,
+    "MAX_VALUE": 3500.0,
+    "RESOLUTION": 512
+  },
+  "FLIP_BORDER_RECTIFICATION": {
+    "BLUR_RADIUS": 0,
+    "THRESHOLD": 0,
+    "WIDTH_SAMPLE": 20,
+    "RECTIFIED_WIDTH": 0,
+    "SPLINE_SMOOTHNESS": 0,
+    "POINT_STRIDE": 10
+  },
+  "TRAIN_TEST_SPLIT": {
+    "TEST_PERCENTAGE": 20
+  },
+  "WIDTH_SPLIT": {
+    "MAX_WIDTH": 100,
+    "ZERO_PADDING": false
+  },
+  "STATS": {
+    "DICOM": null,
+    "RGB": {
+      "total": 410,
+      "processed": 410,
+      "resolution": 512
+    },
+    "FLIP": {
+      "total": 410,
+      "processed": 410,
+      "flipped": 201,
+      "not_flipped": 209,
+      "errors": 0
+    },
+    "RECTIFIED": {
+      "total": 410,
+      "processed": 410,
+      "errors": 0
+    },
+    "SPLIT": {
+      "total": 410,
+      "training": 328,
+      "test": 82,
+      "seed": 42
+    },
+    "WIDTH_SPLIT": {
+      "training": {
+        "processed_files": 328,
+        "generated_tiles": 1809
+      },
+      "test": {
+        "processed_files": 82,
+        "generated_tiles": 458
+      }
+    }
+  },
+  "SUMMARY": {
+    "png16": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/images/png16",
+      "count": 410
+    },
+    "rgb_512": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/images/rgb_512",
+      "count": 410
+    },
+    "rectified": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/images/rectified",
+      "count": 410
+    },
+    "split_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/splits/all",
+      "count": 410
+    },
+    "split_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/splits/training",
+      "count": 328
+    },
+    "split_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/splits/test",
+      "count": 82
+    },
+    "width_all": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/width_splits/all",
+      "count": 2267
+    },
+    "width_training": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/width_splits/training",
+      "count": 1809
+    },
+    "width_test": {
+      "path": "/run/media/zapata/F/Dataset_mam-e/real-out/INbreast_png/width_splits/test",
+      "count": 458
+    }
+  }
+}
