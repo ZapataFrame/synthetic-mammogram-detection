@@ -1,21 +1,49 @@
-<img src="https://www.cinvestav.mx/Portals/_default/skins/cinvestav2020v2/img/logocinves_tamaulipas.png" alt="Image" height="70"/>
+<img src="./assets/cinvestav-tamaulipas.png" alt="Logo cinvestav" height="70"/>
 
 # Detección de imágenes mastográficas sintéticas: Un método ligero a partir de la transición piel-fondo
----
-    
+
+<div align="center">
+
 [![Articulo](https://img.shields.io/badge/Artículo-279c92?style=for-the-badge&logo=google-docs&logoColor=white)](#)
 [![Notebooks](https://img.shields.io/badge/Notebooks-007269?style=for-the-badge&logo=jupyter&logoColor=white)](#)
 [![Modelos](https://img.shields.io/badge/Modelos-6b8a86?style=for-the-badge&logo=huggingface&logoColor=white)](#)
 [![Datasets](https://img.shields.io/badge/Datasets-6c8dc7?style=for-the-badge&logo=googledrive&logoColor=white)](#)
 [![Outputs](https://img.shields.io/badge/Outputs-345b91?style=for-the-badge&logo=google-docs&logoColor=white)](#)
+</div>
 
-Autores
+## Autores
+- [Diego Eduardo Zapata Aguilar](https://www.linkedin.com/in/diego-eduardo-zapata-aguilar-a645823aa/)
+- [José Juan García Hernández](https://www.cinvestav.mx/investigacion/directorio-de-investigacion/jos233-juan-garc237a-hern225ndez)
+- [Edwyn Javier Aldana Bobadilla](https://www.cinvestav.mx/tamps/investigacion/directorio-de-investigacion/edwyn-javier-aldana-bobadilla)
 
-- Diego Eduardo Zapata Aguilar
-- José Juan García Hernández
-- Edwyn Javier Aldana Bobadilla
-
-<img src="https://placehold.co/50x50" width="50" height="50" style="border-radius:50%; vertical-align:middle;">
+<!--<table>
+  <tr>
+    <td align="center">
+      <a href="#" title="defina o título do link">
+        <img src="https://avatars.githubusercontent.com/u/195972968" width="100px"/><br>
+        <sub>
+          <b>Diego Eduardo Zapata Aguilar</b>
+        </sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="#" title="defina o título do link">
+        <img src="https://www.cinvestav.mx/Portals/0/EasyDNNNews/13267/images/FOTO-1-600-600-p-L-97.jpg" width="100px"/><br>
+        <sub>
+          <b>José Juan García Hernández</b>
+        </sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="#" title="defina o título do link">
+        <img src="https://www.cinvestav.mx/Portals/0/EasyDNNNews/13600/images/Edwyn-Aldana-Bobadilla-3-600-600-p-L-97.png" height="100px"/><br>
+        <sub>
+          <b>Edwyn Javier Aldana Bobadilla</b>
+        </sub>
+      </a>
+    </td>
+  </tr>
+</table>-->
 
 ---
 
@@ -33,8 +61,10 @@ Los resultados son consistentes con la hipótesis de que la región de transici�
 y sugieren además que factores como el formato de origen, el preprocesamiento aplicado y el fabricante del equipo de adquisición influyen de forma importante en la capacidad de generalización.
 
 ---
+## Preprocesamiento
+imagen del preprocesamiento
 
-## ⚙️ Generadores y Modelos
+## Generadores y Modelos
 
 | Generador | Notebook de Generación |
 | :--- | :--- |
