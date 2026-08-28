@@ -6,7 +6,7 @@
 
 [![Articulo](https://img.shields.io/badge/Artículo-007269?style=for-the-badge&logo=google-docs&logoColor=white)](#)
 [![Notebooks](https://img.shields.io/badge/Notebooks-279c92?style=for-the-badge&logo=jupyter&logoColor=white)](./Notebooks)
-[![Modelos](https://img.shields.io/badge/Modelos-6b8a86?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/diego-zapata/synthetic-mammogram-detection)
+[![Modelos](https://img.shields.io/badge/Modelos-6b8a86?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/diego-zapata/synthetic-mammogram-detection)
 [![Datasets](https://img.shields.io/badge/Datasets-6c8dc7?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/diego-zapata/synthetic-mammogram-detection-dataset)
 [![Outputs](https://img.shields.io/badge/Outputs-345b91?style=for-the-badge&logo=google-docs&logoColor=white)](./Resultados/Experimentos)
 
