@@ -1,17 +1,15 @@
 <img src="./assets/cinvestav-tamaulipas.png" alt="Logo cinvestav" height="70"/>
 
-# Detección de imágenes mastográficas sintéticas: Un método ligero a partir de la transición piel-fondo
-
 <div align="center">
 
-[![Articulo](https://img.shields.io/badge/Artículo-279c92?style=for-the-badge&logo=google-docs&logoColor=white)](#)
-[![Notebooks](https://img.shields.io/badge/Notebooks-007269?style=for-the-badge&logo=jupyter&logoColor=white)](#)
-[![Modelos](https://img.shields.io/badge/Modelos-6b8a86?style=for-the-badge&logo=huggingface&logoColor=white)](#)
-[![Datasets](https://img.shields.io/badge/Datasets-6c8dc7?style=for-the-badge&logo=googledrive&logoColor=white)](#)
-[![Outputs](https://img.shields.io/badge/Outputs-345b91?style=for-the-badge&logo=google-docs&logoColor=white)](#)
+# Detección de imágenes mastográficas sintéticas: Un método ligero a partir de la transición piel-fondo
 
-<br>
-    
+[![Articulo](https://img.shields.io/badge/Artículo-007269?style=for-the-badge&logo=google-docs&logoColor=white)](#)
+[![Notebooks](https://img.shields.io/badge/Notebooks-279c92?style=for-the-badge&logo=jupyter&logoColor=white)](./Notebooks)
+[![Modelos](https://img.shields.io/badge/Modelos-6b8a86?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/diego-zapata/synthetic-mammogram-detection)
+[![Datasets](https://img.shields.io/badge/Datasets-6c8dc7?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/diego-zapata/synthetic-mammogram-detection-dataset)
+[![Outputs](https://img.shields.io/badge/Outputs-345b91?style=for-the-badge&logo=google-docs&logoColor=white)](./Resultados/Experimentos)
+
 [![Diego Eduardo Zapata Aguilar](https://custom-icon-badges.demolab.com/badge/Diego%20Eduardo%20Zapata%20Aguilar-345b91?style=flat&logo=person&logoColor=white&labelColor=345b91)](https://www.linkedin.com/in/diego-eduardo-zapata-aguilar-a645823aa/)
 [![José Juan García Hernández](https://custom-icon-badges.demolab.com/badge/José%20Juan%20García%20Hernández-345b91?style=flat&logo=person&logoColor=white&labelColor=345b91)](https://www.cinvestav.mx/investigacion/directorio-de-investigacion/jos233-juan-garc237a-hern225ndez)
 [![Edwyn Javier Aldana Bobadilla](https://custom-icon-badges.demolab.com/badge/Edwyn%20Javier%20Aldana%20Bobadilla-345b91?style=flat&logo=person&logoColor=white&labelColor=345b91)](https://www.cinvestav.mx/tamps/investigacion/directorio-de-investigacion/edwyn-javier-aldana-bobadilla)
@@ -38,10 +36,9 @@ y sugieren además que factores como el formato de origen, el preprocesamiento a
 
 | Generador | Notebook de Generación |
 | :--- | :--- |
-| **MAM-E** | [Ver Notebook](path/to/notebook_mame) |
-| **MAMBO** | [Ver Notebook](path/to/notebook_mambo) |
-| **MammoGANesis** | [Ver Notebook](path/to/notebook_mammoganesis) |
-| **MONAI** | [Dataset MONAI](path/to/dataset_monai) |
+| **MAM-E** | [Notebook](./Notebooks/Generadores/MAM-E.ipynb) |
+| **MAMBO** | [Notebook](./Notebooks/Generadores/Mambo.ipynb) |
+| **MammoGANesis** | [Notebook](./Notebooks/Generadores/MammoGANesis.ipynb) |
 
 ---
 
@@ -49,15 +46,16 @@ y sugieren además que factores como el formato de origen, el preprocesamiento a
 
 | Conjunto de Datos | Link |
 | :--- | :--- |
-| VinDr-Mammo | [Dataset](path/to/vindr) |
-| INbreast | [Dataset](path/to/inbreast_dicom) |
-| DMID | [Dataset](path/to/dmid) |
-| NLBS | [Dataset](path/to/nlbs_dicom) |
-| CSAW-M | [Dataset](path/to/csaw_dicom) |
+| VinDr-Mammo | [Dataset](https://www.physionet.org/content/vindr-mammo/1.0.0/) |
+| INbreast | [Dataset](https://www.kaggle.com/datasets/ramanathansp20/inbreast-dataset) |
+| DMID | [Dataset](https://doi.org/10.6084/m9.figshare.24522883) |
+| NLBS | [Dataset](https://doi.org/10.1038/s41597-025-05866-0) |
+| CSAW-M | [Dataset](https://figshare.com/s/65bfb8f90a454207a275) |
 | Original | [Dataset](path/to/original) |
-| INbreast-PNG | [Dataset](path/to/inbreast_png) |
-| NLBS-PNG | [Dataset](path/to/nlbs_png) |
-| CSAW-M-PNG | [Dataset](path/to/csaw_png) |
+| INbreast-PNG | [Dataset](https://www.kaggle.com/datasets/orvile/inbreast-png-dataset7) |
+| DMID-PNG | [Dataset](https://www.kaggle.com/datasets/orvile/dmid-breast-cancer-mammography-dataset-png) |
+| CSAW-M-PNG | [Dataset](https://figshare.com/s/65bfb8f90a454207a275) |
+| MONAI | [Dataset](https://huggingface.co/datasets/SinKove/synthetic_mammography_csaw) |
 
 ---
 
@@ -75,27 +73,30 @@ Para lograr esto, se utiliza la librería OpenCV y SciPy.
 7. Se realiza un remapeo de los píxeles a lo largo del borde sobre la imagen original, utilizando la dirección normal calculada para muestrear una banda de píxeles alrededor de la curva, obteniendo así la representación rectificada del borde.
 8. Se dividen las imágenes rectificadas en bloques de tamaño fijo, con el objetivo de generar los conjuntos de datos finales utilizados para el entrenamiento de los modelos.
 
+**Notebook:** [Preprocesamiento](./Notebooks/Preprocesamiento.ipynb)
+
+<div align="center">
 <img src="./assets/pipeline.svg" alt="Pipeline" />
-
-<!--Imagen utilizada: Generador:MAM-E Nombre:mammo_Siemens_CC_seed112137_20260602-180007_rectified -->
-
+</div>
 ---
 
 ## Experimentos y Resultados
 
 Se evaluaron 5 configuraciones experimentales (Ex1–Ex5), combinando distintos conjuntos de datos de entrenamiento para analizar el impacto del formato de origen y el fabricante del equipo en los modelos (SVM Lineal, SVM RBF, Random Forest y MLP).
 
+> **Notebooks:** [Entrenamiento](./Notebooks/Entrenamiento.ipynb) | [Evaluación](./Notebooks/Evaluación.ipynb)
+
 | Experimento | Modelos | Métricas |
 | :---: | :---: | :---: |
-| **Ex1** | [Modelos](path/to/models_ex1) | [Métricas](path/to/outputs_ex1) |
-| **Ex2** | [Modelos](path/to/models_ex2) | [Métricas](path/to/outputs_ex2) |
-| **Ex3** | [Modelos](path/to/models_ex3) | [Métricas](path/to/outputs_ex3) |
-| **Ex4** | [Modelos](path/to/models_ex4) | [Métricas](path/to/outputs_ex4) |
-| **Ex5** | [Modelos](path/to/models_ex5) | [Métricas](path/to/outputs_ex5) |
+| **Ex1** | [Modelos](https://huggingface.co/diego-zapata/synthetic-mammogram-detection/tree/main/Ex1_vindr_nlbs_vs_mame_mammoganesis) | [Métricas](./Resultados/Experimentos/Ex1_vindr_nlbs_vs_mame_mammoganesis) |
+| **Ex2** | [Modelos](https://huggingface.co/diego-zapata/synthetic-mammogram-detection/tree/main/Ex2_vindr_inbreast_nlbs_original_vs_mame_mammoganesis) | [Métricas](./Resultados/Experimentos/Ex2_vindr_inbreast_nlbs_original_vs_mame_mammoganesis) |
+| **Ex3** | [Modelos](https://huggingface.co/diego-zapata/synthetic-mammogram-detection/tree/main/Ex3_vindr_inbreast_nlbs_original_vs_mameth0_mammoganesis) | [Métricas](./Resultados/Experimentos/Ex3_vindr_inbreast_nlbs_original_vs_mameth0_mammoganesis) |
+| **Ex4** | [Modelos](https://huggingface.co/diego-zapata/synthetic-mammogram-detection/tree/main/Ex4_vindr_nlbs_original_csaw-m_vs_mameth0_mambo_mammoganesis) | [Métricas](./Resultados/Experimentos/Ex4_vindr_nlbs_original_csaw-m_vs_mameth0_mambo_mammoganesis) |
+| **Ex5** | [Modelos](https://huggingface.co/diego-zapata/synthetic-mammogram-detection/tree/main/Ex5_vindr_inbreast_nlbs_original_csaw-m_vs_mameth0_mammoganesis_monai) | [Métricas](./Resultados/Experimentos/Ex5_vindr_inbreast_nlbs_original_csaw-m_vs_mameth0_mammoganesis_monai) |
 
 ---
 
-## 📖 Citación
+## Citación
 
 ```bibtex
 @article{
